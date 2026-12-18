@@ -22,7 +22,7 @@ window.PRE_CONFIG = {
   address:     "Av. Olegário Maciel, 1453 · Belo Horizonte / MG",
 
   // WhatsApp do agendamento (só dígitos: 55 + DDD + número). Deixe "" para esconder o botão.
-  supportWhatsapp: "",
+  supportWhatsapp: "553190686500",
 
   // Instagram (aparece no rodapé e na tela final)
   instagram: "drjoaodinali",

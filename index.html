@@ -486,7 +486,7 @@ function envia(){
       '<li>Separe exames recentes, fotos antigas do cabelo e a lista dos seus remédios.</li>'+
       '<li>No dia, venha com o cabelo limpo, sem produtos e sem raspar. Chegue 10 minutos antes.</li>'+
       '<li>Ao final da consulta você recebe as suas opções de plano, explicadas com calma.</li></ol>'+
-      (CFG.supportWhatsapp?'<a class="wa" href="https://wa.me/'+esc(CFG.supportWhatsapp)+'" target="_blank" rel="noopener">Falar com a equipe</a>':'')+
+      (CFG.supportWhatsapp?'<a class="wa" href="https://wa.me/'+esc(CFG.supportWhatsapp)+'?text='+encodeURIComponent('Olá! Acabei de preencher a pré-consulta do Dr. João Dinali e gostaria de agendar minha consulta.')+'" target="_blank" rel="noopener">Falar com a equipe</a>':'')+
       '</div>';
     BAR.style.width='100%'; document.getElementById('formulario').scrollIntoView({behavior:'smooth',block:'start'});
   }
