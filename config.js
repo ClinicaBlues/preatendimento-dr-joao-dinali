@@ -9,7 +9,7 @@ window.PRE_CONFIG = {
   // URL do robô (Google Apps Script) que recebe a ficha e manda o resumo por
   // e-mail para o Dr. João e a equipe. Passo a passo no LEIA-ME.md.
   // Enquanto estiver vazio, a página funciona em MODO DE TESTE (não envia nada).
-  endpointUrl: "",
+  endpointUrl: "https://script.google.com/macros/s/AKfycby1gBWuS6KeMbuCTj_ScGqYGdvVC-KjES7q1xtKMOizcGzCrQOpQrEa-SO66coF5BWDqw/exec",
 
   // Senha simples entre o site e o robô. Precisa ser IGUAL à WRITE_KEY do Code.gs.
   writeKey: "dinali-pre-2026",
