@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pré-consulta · Dr. João Dinali · Instituto Dinali</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#251912">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap">
+<style>
+:root{--cafe:#251912;--cafe-2:#3A2B21;--cafe-3:#4A3A2E;--gold:#CFA358;--gold-l:#DDBF86;--gold-d:#A47F3E;
+--creme:#E5E4E0;--paper:#FAF8F4;--line:#E4DACB;--ink:#1E140E;--mut:#705E4E;--ok:#2E7D4F;--bad:#A63A2B}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Montserrat",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.serif{font-family:"Libre Baskerville",Georgia,serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600}
+
+/* ---------- topo ---------- */
+.nav{background:var(--cafe);border-bottom:1px solid rgba(207,163,88,.18)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.nav img{height:34px;width:auto;max-width:60vw;display:block}
+.nav span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#BFB3A5}
+.hero{position:relative;background:var(--cafe);color:var(--creme);overflow:hidden}
+.hero .ph{position:absolute;inset:0;background:url(img/dr-joao-hero.jpg) 62% 30%/cover no-repeat}
+.hero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(37,25,18,.97) 0%,rgba(37,25,18,.9) 38%,rgba(37,25,18,.35) 70%,rgba(37,25,18,.15) 100%)}
+.hero .wrap{position:relative;padding:58px 22px 54px}
+.hero h1{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;font-size:34px;line-height:1.22;margin:14px 0 14px;max-width:16ch;color:#F4EFE7}
+.hero p{color:#CFC4B6;font-size:15.5px;max-width:44ch}
+.hero .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.hero .tags span{border:1px solid rgba(207,163,88,.55);background:rgba(207,163,88,.1);color:#EADBC0;font-size:12.5px;padding:7px 12px;border-radius:2px}
+.hero .go{display:inline-block;margin-top:26px;background:var(--gold);color:var(--cafe);text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:15px 26px;border-radius:2px}
+.hero .go:hover{background:var(--gold-l)}
+
+/* ---------- números ---------- */
+.nums{background:var(--cafe-2);color:var(--creme)}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:0 22px}
+.nums div{padding:22px 10px;text-align:center;border-left:1px solid rgba(207,163,88,.16)}
+.nums div:first-child{border-left:0}
+.nums b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:26px;color:var(--gold)}
+.nums small{display:block;font-size:11.5px;color:#BFB3A5;line-height:1.35;margin-top:4px}
+
+/* ---------- blocos de conteúdo ---------- */
+.sec{padding:52px 0 8px}
+.sec h2.t{font-family:"Libre Baskerville",serif;font-weight:400;font-size:26px;line-height:1.3;color:var(--cafe);margin:10px 0 12px}
+.sec p.l{color:var(--cafe-3);font-size:15.5px;max-width:60ch}
+.sec .eyebrow{color:var(--gold-d)}
+.atos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.ato{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:2px;padding:20px 18px}
+.ato i{font-style:normal;font-family:"Libre Baskerville",serif;font-size:13px;color:var(--gold-d)}
+.ato h3{font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px;color:var(--cafe);margin:6px 0 8px;line-height:1.3}
+.ato p{font-size:14px;color:var(--mut);line-height:1.55}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.op{border:1px solid var(--line);background:#fff;border-radius:2px;padding:20px}
+.op.full{background:var(--cafe);border-color:var(--cafe);color:var(--creme)}
+.op h4{font-family:"Libre Baskerville",serif;font-weight:400;font-size:18px;margin:6px 0 8px}
+.op.full h4{color:#F4EFE7}
+.op p{font-size:14px;color:var(--mut)}
+.op.full p{color:#CFC4B6}
+.op .eyebrow{color:var(--gold-d)}
+.op.full .eyebrow{color:var(--gold)}
+.inst{display:grid;grid-template-columns:240px 1fr;gap:26px;align-items:center;margin-top:24px}
+.inst img{width:100%;height:280px;object-fit:cover;object-position:center 30%;border-radius:2px;display:block}
+.inst ul{list-style:none}
+.inst li{position:relative;padding:9px 0 9px 22px;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--cafe-3)}
+.inst li:last-child{border-bottom:0}
+.inst li:before{content:"";position:absolute;left:0;top:17px;width:10px;height:1px;background:var(--gold)}
+.dr{display:grid;grid-template-columns:1fr 200px;gap:26px;align-items:end;margin-top:30px;background:var(--cafe);color:var(--creme);border-radius:2px;overflow:hidden}
+.dr .tx{padding:28px 0 28px 28px}
+.dr h3{font-family:"Libre Baskerville",serif;font-weight:400;font-size:22px;color:#F4EFE7;margin:8px 0 4px}
+.dr .crm{font-size:12px;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
+.dr p{font-size:14px;color:#CFC4B6;margin-top:12px;line-height:1.65}
+.dr img{width:100%;max-width:200px;height:auto;max-height:320px;object-fit:cover;object-position:top;display:block;align-self:end;justify-self:end}
+.prep{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin-top:20px}
+.prep div{font-size:14px;color:var(--cafe-3);padding-left:28px;position:relative}
+.prep div b{position:absolute;left:0;top:0;font-family:"Libre Baskerville",serif;font-weight:400;color:var(--gold-d)}
+
+/* ---------- formulário ---------- */
+.formbox{margin:46px 0 0;background:#fff;border:1px solid var(--line);border-radius:2px;box-shadow:0 18px 40px rgba(37,25,18,.07)}
+.formhead{background:var(--cafe);color:var(--creme);padding:22px 26px}
+.formhead h2{font-family:"Libre Baskerville",serif;font-weight:400;font-size:22px;color:#F4EFE7;margin-top:6px}
+.formhead p{font-size:13.5px;color:#BFB3A5;margin-top:4px}
+.bar{height:4px;background:var(--line)}
+.bar i{display:block;height:100%;background:var(--gold);width:0;transition:width .35s ease}
+.steps{display:flex;gap:6px;padding:16px 26px 0;flex-wrap:wrap}
+.steps span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#B3A595;padding:4px 0;border-bottom:2px solid transparent}
+.steps span.on{color:var(--cafe);border-color:var(--gold);font-weight:600}
+.steps span.ok{color:var(--gold-d)}
+#f{padding:22px 26px 30px}
+.stepno{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-d);font-weight:600;margin-bottom:5px}
+#f h3.h{font-family:"Libre Baskerville",serif;font-weight:400;font-size:23px;color:var(--cafe);margin-bottom:5px;line-height:1.3}
+.sub{color:var(--mut);font-size:14.5px;margin-bottom:22px}
+.f{margin-bottom:20px}
+label.q{display:block;font-weight:600;font-size:14.5px;margin-bottom:8px;color:var(--cafe-2)}
+label.q span.opt{font-weight:400;color:var(--mut);font-size:13px}
+input[type=text],input[type=tel],input[type=email],input[type=date],select,textarea{
+width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:2px;background:#fff;color:var(--ink);transition:.18s}
+textarea{min-height:92px;resize:vertical;line-height:1.5}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(207,163,88,.18)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-block;padding:9px 15px;border:1px solid var(--line);border-radius:2px;background:#fff;font-size:14px;cursor:pointer;transition:.18s;user-select:none}
+.chip span:hover{border-color:var(--gold-l)}
+.chip input:checked+span{background:var(--cafe);color:#F4EFE7;border-color:var(--cafe)}
+.chip input:focus-visible+span{box-shadow:0 0 0 3px rgba(207,163,88,.35)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.cards .chip span{display:block;padding:13px 14px;line-height:1.35}
+.cards .chip span small{display:block;font-size:12.5px;color:var(--mut);margin-top:3px}
+.cards .chip input:checked+span small{color:#CFC4B6}
+.scale{display:flex;gap:5px;flex-wrap:wrap}
+.scale .chip span{min-width:42px;text-align:center;padding:9px 0}
+.scale .lg{display:flex;justify-content:space-between;width:100%;font-size:12px;color:var(--mut);margin-top:5px}
+.lik{border:1px solid var(--line);border-radius:2px;background:#fff;overflow:hidden}
+.lik .row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line)}
+.lik .row:last-child{border-bottom:none}
+.lik .row p{font-size:14.5px;line-height:1.35}
+.lik .opts{display:flex;gap:4px}
+.lik .opts .chip span{min-width:34px;text-align:center;padding:7px 0;font-size:13px}
+.cond{display:none}
+.cond.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.hint{font-size:13px;color:var(--mut);margin-top:6px}
+.note{background:#F4EEE3;border-left:3px solid var(--gold);padding:11px 15px;font-size:13.5px;color:var(--cafe-3);margin:18px 0 16px;font-weight:600;letter-spacing:.02em}
+.cons{display:flex;gap:11px;align-items:flex-start;background:#FAF8F4;border:1px solid var(--line);border-radius:2px;padding:15px;margin-top:6px}
+.cons input{margin-top:4px;width:19px;height:19px;accent-color:var(--cafe);flex:none}
+.cons label{font-size:14px;line-height:1.5;color:var(--cafe-3)}
+.acts{display:flex;gap:10px;margin-top:26px;align-items:center;flex-wrap:wrap}
+.btn{font:inherit;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:15px 26px;border-radius:2px;border:1px solid var(--cafe);background:var(--cafe);color:#F4EFE7;cursor:pointer;transition:.18s}
+.btn:hover{background:var(--cafe-2)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--cafe)}
+.btn.gold:hover{background:var(--gold-l)}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+.btn.sec{background:transparent;color:var(--cafe);border-color:var(--line)}
+.err{color:var(--bad);font-size:14px;margin-top:9px;display:none}
+.err.on{display:block}
+.bad{border-color:var(--bad)!important}
+.done{text-align:center;padding:26px 0 8px}
+.done .tick{width:74px;height:74px;border-radius:50%;background:#F4EEE3;border:1px solid var(--gold-l);display:grid;place-items:center;margin:0 auto 18px;font-size:34px;color:var(--gold-d)}
+.done h3{font-family:"Libre Baskerville",serif;font-weight:400;font-size:26px;color:var(--cafe)}
+.done p{color:var(--mut);max-width:48ch;margin:10px auto 18px}
+.done ol{text-align:left;max-width:520px;margin:18px auto 22px;counter-reset:n;list-style:none}
+.done ol li{counter-increment:n;position:relative;padding:10px 0 10px 40px;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--cafe-3)}
+.done ol li:before{content:counter(n);position:absolute;left:0;top:9px;width:26px;height:26px;border-radius:50%;border:1px solid var(--gold);color:var(--gold-d);font-family:"Libre Baskerville",serif;font-size:13px;display:grid;place-items:center}
+.wa{display:inline-flex;align-items:center;gap:9px;background:#25D366;color:#fff;text-decoration:none;padding:14px 24px;border-radius:2px;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.test{background:#FBF4E2;border:1px solid var(--gold-l);color:#7A5B1E;padding:10px 14px;font-size:13px;margin:0 26px;margin-top:16px}
+footer{background:var(--cafe);color:#9F9384;margin-top:56px;padding:34px 0 40px;font-size:12.5px;line-height:1.7}
+footer img{height:30px;width:auto;margin-bottom:14px;display:block}
+footer b{color:var(--creme);font-weight:500}
+@media(max-width:680px){
+ .hero .ph{background-position:54% 0;background-size:auto 300px;background-color:#251912}
+ .hero .ph:after{background:linear-gradient(180deg,rgba(37,25,18,.05) 0%,rgba(37,25,18,.25) 160px,rgba(37,25,18,1) 300px)}
+ .hero .wrap{padding:250px 22px 40px}.hero h1{font-size:27px}
+ .nums .wrap{grid-template-columns:repeat(2,1fr)}.nums div:nth-child(3){border-left:0}.nums div{border-top:1px solid rgba(207,163,88,.12)}
+ .atos,.duo,.prep,.g2,.cards{grid-template-columns:1fr}
+ .inst{grid-template-columns:1fr}.inst img{height:220px}
+ .dr{grid-template-columns:1fr 120px}.dr .tx{padding:22px 0 22px 20px}
+ #f{padding:20px 18px 26px}.formhead{padding:20px 18px}.steps{padding:14px 18px 0}.test{margin:16px 18px 0}
+ .lik .row{grid-template-columns:1fr;gap:7px}
+}
+</style>
+</head>
+<body>
+
+<div class="nav"><div class="wrap">
+  <img src="img/logo-dinali-claro.png" alt="Instituto Dinali" width="355" height="90">
+  <span>Pré-consulta</span>
+</div></div>
+
+<header class="hero">
+  <div class="ph" role="img" aria-label="Dr. João Dinali no Instituto Dinali"></div>
+  <div class="wrap">
+    <div class="eyebrow">Belo Horizonte · MG</div>
+    <h1>A sua consulta começa antes de você chegar</h1>
+    <p>Em cerca de 6 minutos você me conta a sua história. Eu leio tudo antes de te receber, e o nosso tempo juntos fica para o que importa: entender o seu caso e desenhar o seu plano.</p>
+    <div class="tags"><span>Planejamento personalizado</span><span>Linha frontal desenhada com precisão</span><span>12 meses de acompanhamento</span></div>
+    <a class="go" href="#formulario">Começar a pré-consulta</a>
+  </div>
+</header>
+
+<section class="nums"><div class="wrap">
+  <div><b>+3.500</b><small>pacientes atendidos no Instituto</small></div>
+  <div><b>100%</b><small>das cirurgias em hospital-dia com anestesista</small></div>
+  <div><b>12</b><small>meses de acompanhamento médico e de enfermagem</small></div>
+  <div><b>FR · IL</b><small>fellowship em transplante na França e em Israel</small></div>
+</div></section>
+
+<main class="wrap">
+
+  <section class="sec">
+    <div class="eyebrow">Como é a consulta</div>
+    <h2 class="t">Uma consulta em três momentos, do jeito que o seu caso merece</h2>
+    <p class="l">Calvície e queda não são iguais em ninguém. Por isso a consulta não é uma conversa rápida para falar de cirurgia: é o momento de entender por que o seu cabelo está mudando, o que ainda dá para preservar e o que vale a pena reconstruir.</p>
+    <div class="atos">
+      <div class="ato"><i>1º momento</i><h3>Conexão e escuta</h3><p>Começamos pelo que você respondeu aqui: a sua história, o que já tentou, o que te incomoda e onde quer chegar.</p></div>
+      <div class="ato"><i>2º momento</i><h3>Exame e compreensão</h3><p>Tricoscopia digital, fotos padronizadas, análise da área doadora e do grau da queda. Quando há indicação, desenhamos a linha frontal.</p></div>
+      <div class="ato"><i>3º momento</i><h3>Orientação e plano</h3><p>Você sai sabendo o que está acontecendo, o que fazer agora e quais caminhos fazem sentido para você.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="eyebrow">O seu plano</div>
+    <h2 class="t">Sempre duas opções, para você escolher com clareza</h2>
+    <p class="l">Ao final da consulta, quando houver indicação, eu apresento dois caminhos montados para o seu caso. Os dois são seguros e bem acompanhados; a diferença está no quanto de cuidado envolve antes e depois.</p>
+    <div class="duo">
+      <div class="op"><div class="eyebrow">Opção essencial</div><h4>O necessário, bem feito</h4><p>O tratamento ou a cirurgia com o acompanhamento padrão do Instituto: retornos, enfermagem e fotos comparadas até o resultado.</p></div>
+      <div class="op full"><div class="eyebrow">Opção completa</div><h4>O cuidado do começo ao fim</h4><p>Tudo da essencial, mais o protocolo de preparo e de proteção dos fios antes e depois, mais encontros e acompanhamento mais próximo ao longo do ano.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="eyebrow">O Instituto Dinali</div>
+    <h2 class="t">Estrutura hospitalar própria, no coração de Belo Horizonte</h2>
+    <div class="inst">
+      <img src="img/dr-joao-cirurgia.jpg" alt="Dr. João Dinali durante cirurgia de transplante capilar" width="736" height="695" loading="lazy">
+      <ul>
+        <li>Hospital-dia com atuação em transplante capilar, saúde capilar e estética</li>
+        <li>Cirurgia FUE fio a fio, sempre em ambiente hospitalar com anestesista</li>
+        <li>Equipe médica e de enfermagem do pré ao pós-operatório</li>
+        <li>Pacientes de todo o Brasil e do exterior</li>
+        <li>Av. Olegário Maciel, 1453 · Belo Horizonte</li>
+      </ul>
+    </div>
+    <div class="dr">
+      <div class="tx">
+        <div class="crm">Quem vai te atender</div>
+        <h3>Dr. João Dinali</h3>
+        <div class="crm" id="drCrm">CRM-MG 88.768</div>
+        <p>Formado pela UNIFENAS, com aprimoramento em saúde capilar no Hospital da Baleia e fellowship em transplante capilar na França e em Israel. Fundador e diretor do Instituto Dinali.</p>
+      </div>
+      <img src="img/dr-joao-retrato.jpg" alt="Dr. João Dinali" width="456" height="695" loading="lazy">
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="eyebrow">Para aproveitar a consulta</div>
+    <h2 class="t">Traga com você</h2>
+    <div class="prep">
+      <div><b>1</b>Exames de sangue dos últimos 6 meses, se tiver.</div>
+      <div><b>2</b>Fotos antigas do seu cabelo, para compararmos a evolução.</div>
+      <div><b>3</b>Nome e dose dos remédios e suplementos que você usa.</div>
+      <div><b>4</b>Venha com o cabelo limpo, sem pomada ou spray, e sem raspar.</div>
+    </div>
+  </section>
+
+  <section class="formbox" id="formulario">
+    <div class="formhead">
+      <div class="eyebrow">Pré-consulta</div>
+      <h2>Me conte a sua história</h2>
+      <p>As respostas vão direto para mim e para a minha equipe. Nada aqui é publicado.</p>
+    </div>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="steps" id="steps"></div>
+    <div class="test" id="test" style="display:none">Modo de teste: as respostas ainda não são enviadas. Preencha <code>endpointUrl</code> no <code>config.js</code>.</div>
+    <form id="f" novalidate></form>
+  </section>
+
+</main>
+
+<footer><div class="wrap">
+  <img src="img/logo-dinali-claro.png" alt="Instituto Dinali" width="355" height="90">
+  <div id="ftr"></div>
+  <p style="margin-top:10px">As informações deste formulário são usadas apenas para o seu atendimento, nos termos da LGPD (Lei nº 13.709/2018). Este formulário não substitui a consulta médica, não gera diagnóstico e não garante indicação cirúrgica. Resultados variam de pessoa para pessoa.</p>
+</div></footer>
+
+<script src="config.js"></script>
+<script>
+var CFG = Object.assign({doctorName:"Dr. João Dinali",doctorShort:"Dr. João",crm:"CRM-MG 88.768",clinic:"Instituto Dinali",address:"",supportWhatsapp:"",instagram:"",endpointUrl:"",writeKey:"",privacyUrl:""}, window.PRE_CONFIG||{});
+var esc = function(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+document.getElementById('drCrm').textContent = CFG.crm;
+document.getElementById('ftr').innerHTML = '<b>'+esc(CFG.doctorName)+'</b> · '+esc(CFG.crm)+'<br>'+esc(CFG.clinic)+' · '+esc(CFG.address)+(CFG.instagram?'<br>Instagram @'+esc(CFG.instagram):'')+(CFG.privacyUrl?'<br><a style="color:#DDBF86" href="'+esc(CFG.privacyUrl)+'">Política de privacidade</a>':'');
+if(!CFG.endpointUrl) document.getElementById('test').style.display='block';
+
+var D = {};
+function chips(name,opts,multi,cls){
+  return '<div class="'+(cls||'chips')+'">'+opts.map(function(o){
+    var v = typeof o==='string'?o:o.v, s = typeof o==='string'?'':(o.s||'');
+    return '<label class="chip"><input type="'+(multi?'checkbox':'radio')+'" name="'+name+'" value="'+esc(v)+'"><span>'+esc(v)+(s?'<small>'+esc(s)+'</small>':'')+'</span></label>';
+  }).join('')+'</div>';
+}
+function scale(name,lo,hi){
+  var h='<div class="scale">';
+  for(var i=0;i<=10;i++) h+='<label class="chip"><input type="radio" name="'+name+'" value="'+i+'"><span>'+i+'</span></label>';
+  return h+'<div class="lg"><span>'+esc(lo)+'</span><span>'+esc(hi)+'</span></div></div>';
+}
+var IMP = ['A minha autoestima e como me vejo no espelho','Fotos, vídeos e eventos','Uso boné, corte ou penteado para disfarçar','Relacionamentos e vida social','Confiança no trabalho'];
+function likert(name,items){
+  return '<div class="lik">'+items.map(function(it,i){
+    var h='<div class="row"><p>'+esc(it)+'</p><div class="opts">';
+    ['0','1','2','3','4'].forEach(function(v){ h+='<label class="chip"><input type="radio" name="'+name+i+'" value="'+v+'"><span>'+v+'</span></label>'; });
+    return h+'</div></div>';
+  }).join('')+'</div><div class="hint">0 = não me afeta · 4 = me afeta muito</div>';
+}
+
+/* ---------------- etapas (método CGS) ---------------- */
+var FRENTES = [
+ {v:'Calvície: entradas ou coroa', s:'Quero entender e tratar'},
+ {v:'Quero fazer transplante capilar', s:'Saber se tenho indicação e como seria'},
+ {v:'Queda ou afinamento dos fios', s:'Está caindo mais ou afinando'},
+ {v:'Transplante de barba', s:'Falhas ou barba rala'},
+ {v:'Transplante de sobrancelha', s:'Falhas ou sobrancelha fina'},
+ {v:'Já operei e quero manter ou corrigir', s:'Aqui ou em outro lugar'},
+ {v:'Falhas em placas', s:'Áreas redondas sem cabelo'},
+ {v:'Couro cabeludo irritado', s:'Coceira, oleosidade ou descamação'}
+];
+var STEPS = [
+{ k:'Você', t:'Quem é você', s:'Para eu saber quem vou receber e como te encontrar.', html:
+  '<div class="f"><label class="q" for="nome">Seu nome completo</label><input id="nome" type="text" autocomplete="name" required></div>'+
+  '<div class="g2"><div class="f"><label class="q" for="nasc">Data de nascimento</label><input id="nasc" type="date" required></div>'+
+  '<div class="f"><label class="q">Sexo</label>'+chips('sexo',['Masculino','Feminino'])+'</div></div>'+
+  '<div class="g2"><div class="f"><label class="q" for="tel">WhatsApp</label><input id="tel" type="tel" inputmode="tel" placeholder="(31) 90000-0000" required></div>'+
+  '<div class="f"><label class="q" for="email">E-mail <span class="opt">(opcional)</span></label><input id="email" type="email" autocomplete="email"></div></div>'+
+  '<div class="g2"><div class="f"><label class="q" for="cidade">Cidade e estado onde você mora</label><input id="cidade" type="text" placeholder="Ex.: Belo Horizonte / MG" required></div>'+
+  '<div class="f"><label class="q" for="prof">Profissão <span class="opt">(opcional)</span></label><input id="prof" type="text"></div></div>'+
+  '<div class="f"><label class="q">Como você chegou até mim?</label>'+chips('origem',['Instagram','TikTok ou YouTube','Indicação de paciente','Indicação de médico','Google','Protocolo Anti-Calvície','Já sou paciente','Outro'])+'</div>'+
+  '<div class="f cond" id="cOrigem"><label class="q" for="origemq">Quem te indicou? <span class="opt">(opcional, para eu agradecer)</span></label><input id="origemq" type="text"></div>'
+},
+{ k:'Sua queixa', t:'O que te trouxe até aqui', s:'Escreva do seu jeito. É a primeira coisa que eu leio.', html:
+  '<div class="f"><label class="q">O que você busca? <span class="opt">(pode marcar mais de um)</span></label>'+chips('frente',FRENTES,true,'cards')+'</div>'+
+  '<div class="f"><label class="q" for="queixa">Me conte com as suas palavras</label><textarea id="queixa" placeholder="Ex.: as minhas entradas aumentaram muito nos últimos dois anos e hoje evito foto de cima" required></textarea></div>'+
+  '<div class="f"><label class="q">Há quanto tempo você percebe isso?</label>'+chips('tempo',['Menos de 6 meses','6 meses a 2 anos','2 a 5 anos','Mais de 5 anos'])+'</div>'+
+  '<div class="f"><label class="q">Está piorando?</label>'+chips('ritmo',['Sim, rápido','Sim, devagar','Está estável','Não sei dizer'])+'</div>'+
+  '<div class="f"><label class="q">Tem calvície na família?</label>'+chips('fam',['Pai','Mãe','Avô ou tios','Irmãos','Não','Não sei'],true)+'</div>'+
+
+  '<div class="cond" id="cCalv"><div class="note">Sobre a sua calvície</div>'+
+   '<div class="f"><label class="q">Como está hoje? <span class="opt">(o mais parecido)</span></label>'+chips('grau',[
+     {v:'Entradas leves',s:'Começando a abrir'},{v:'Entradas marcadas',s:'Bem visíveis'},{v:'Coroa abrindo',s:'Topo de trás'},
+     {v:'Entradas e coroa',s:'As duas áreas'},{v:'Topo ralo',s:'Frente e topo com pouco cabelo'},{v:'Afinamento geral',s:'Fios finos em toda a cabeça'}],false,'cards')+'</div></div>'+
+
+  '<div class="cond" id="cTx"><div class="note">Sobre o transplante</div>'+
+   '<div class="f"><label class="q">Qual área você gostaria de preencher?</label>'+chips('tx_area',['Linha frontal','Entradas','Topo','Coroa','Barba','Sobrancelha'],true)+'</div>'+
+   '<div class="f"><label class="q">Quando você gostaria de fazer?</label>'+chips('tx_quando',['Nos próximos 3 meses','Em 3 a 6 meses','Em 6 a 12 meses','Primeiro quero saber se tenho indicação'])+'</div>'+
+   '<div class="f"><label class="q">Já fez algum transplante?</label>'+chips('tx_antes',['Nunca fiz','Sim, aqui no Instituto','Sim, em outro lugar'])+'</div>'+
+   '<div class="f cond" id="cTxAntes"><label class="q" for="tx_onde">Onde, quando e como ficou o resultado? <span class="opt">(opcional)</span></label><input id="tx_onde" type="text"></div></div>'+
+
+  '<div class="cond" id="cQueda"><div class="note">Sobre a queda</div>'+
+   '<div class="f"><label class="q">Algo destes aconteceu nos últimos 12 meses?</label>'+chips('gat',['Emagreci rápido','Usei caneta de emagrecimento','Dieta muito restrita','Muito estresse','Cirurgia ou internação','Covid ou febre alta','Parto','Uso de hormônio ou anabolizante','Nenhum'],true)+'</div></div>'+
+
+  '<div class="cond" id="cCouro"><div class="note">Sobre o couro cabeludo</div>'+
+   '<div class="f"><label class="q">O que você sente?</label>'+chips('couro',['Coceira','Oleosidade','Descamação ou caspa','Ardor ou dor','Feridas'],true)+'</div></div>'+
+
+  '<div class="f"><label class="q">O que você já usou ou fez? <span class="opt">(pode marcar mais de um)</span></label>'+chips('usou',['Finasterida','Dutasterida','Minoxidil em comprimido','Minoxidil em loção','Shampoo ou tônico','Vitaminas','MMP ou injetáveis','Laser ou LED','PRP ou exossomos','Nada ainda'],true)+'</div>'+
+  '<div class="f cond" id="cUsou"><label class="q" for="usou_res">Como foi? <span class="opt">(melhorou, parou, teve efeito colateral?)</span></label><input id="usou_res" type="text"></div>'
+},
+{ k:'Seu momento', t:'O tamanho disso na sua vida', s:'Não existe resposta certa. Isso me ajuda a entender a sua prioridade.', html:
+  '<div class="f"><label class="q">De 0 a 10, o quanto isso te incomoda hoje?</label>'+scale('incomoda','Quase nada','Me incomoda muito')+'</div>'+
+  '<div class="f"><label class="q">O quanto cada ponto é afetado?</label>'+likert('imp',IMP)+'</div>'+
+  '<div class="f"><label class="q">De 0 a 10, o quanto você se sente pronto(a) para começar a resolver?</label>'+scale('pronto','Só pesquisando','Quero começar já')+'</div>'
+},
+{ k:'Seu objetivo', t:'Onde você quer chegar', s:'É com isso que eu monto as opções que vou te apresentar.', html:
+  '<div class="f"><label class="q" for="doze">Como você quer estar daqui a 12 meses?</label><textarea id="doze" style="min-height:76px" placeholder="Ex.: com a frente preenchida, sem precisar de boné e sem medo de vento ou piscina"></textarea></div>'+
+  '<div class="f"><label class="q">O que você espera da consulta?</label>'+chips('conducao',[
+     {v:'Entender o meu caso e tratar sem cirurgia',s:'Preservar o que tenho'},
+     {v:'Saber se tenho indicação de transplante',s:'E como seria no meu caso'},
+     {v:'Já decidi pelo transplante',s:'Quero o planejamento da cirurgia'},
+     {v:'Quero o cuidado completo',s:'Tratar antes e depois da cirurgia'}],false,'cards')+'</div>'+
+  '<div class="f"><label class="q">O que mais pesa na sua escolha? <span class="opt">(até 3)</span></label>'+chips('pesa',['Resultado natural','Segurança hospitalar','Experiência do médico','Acompanhamento no pós','Não ter cicatriz aparente','Condição de pagamento'],true)+'</div>'+
+  '<div class="f"><label class="q">Sobre o investimento, o que faz mais sentido para você?</label>'+chips('invest',['Quero a solução mais completa para o meu caso','Quero conhecer as opções e as condições','Prefiro começar pelo mais simples'])+'</div>'+
+  '<div class="f"><label class="q">Alguém decide junto com você?</label>'+chips('decide',['Só eu','Esposa, marido ou parceiro(a)','Família','Ainda não pensei nisso'])+'</div>'+
+  '<div class="f"><label class="q">Tem alguma data importante chegando? <span class="opt">(opcional)</span></label>'+chips('data',['Não','Casamento','Viagem','Formatura','Evento de trabalho','Outra'])+'</div>'
+},
+{ k:'Sua saúde', t:'Sua saúde', s:'Por segurança, antes de qualquer tratamento ou cirurgia.', html:
+  '<div class="f"><label class="q">Você tem ou já teve alguma destas condições?</label>'+
+   chips('cond',['Pressão alta','Diabetes','Doença do coração','Problema de coagulação','Tireoide','Anemia ou ferritina baixa','Doença autoimune','Queloide','Herpes','Ansiedade ou pânico','Nenhuma'],true)+'</div>'+
+  '<div class="f"><label class="q" for="remedios">Remédios e suplementos de uso contínuo <span class="opt">(inclusive hormônios, anticoagulantes e AAS)</span></label><textarea id="remedios" style="min-height:66px" placeholder="Se não usa, escreva: nenhum"></textarea></div>'+
+  '<div class="g2"><div class="f"><label class="q" for="alergias">Alergias <span class="opt">(remédio, anestésico, látex)</span></label><input id="alergias" type="text" placeholder="Se não tem, escreva: nenhuma"></div>'+
+  '<div class="f"><label class="q" for="cirurgias">Cirurgias anteriores <span class="opt">(opcional)</span></label><input id="cirurgias" type="text"></div></div>'+
+  '<div class="f"><label class="q">Você fuma?</label>'+chips('fuma',['Não','Sim, cigarro','Sim, cigarro eletrônico ou vape','Parei'])+'</div>'+
+  '<div class="f cond" id="cGesta"><label class="q">Está grávida ou amamentando?</label>'+chips('gesta',['Não','Estou grávida','Estou amamentando','Pretendo engravidar em breve'])+'</div>'+
+  '<div class="f"><label class="q" for="exames">Fez exames de sangue nos últimos 6 meses? <span class="opt">(se tiver, traga na consulta)</span></label><input id="exames" type="text" placeholder="Ex.: sim, em outubro"></div>'+
+  '<div class="f"><label class="q" for="obs">Quer me contar mais alguma coisa? <span class="opt">(opcional)</span></label><textarea id="obs" style="min-height:66px"></textarea></div>'+
+  '<div class="cons"><input type="checkbox" id="lgpd"><label for="lgpd">Autorizo o <b id="lgpdN"></b> e a equipe do Instituto Dinali a usar estas informações para o meu atendimento e o meu prontuário, nos termos da LGPD. Sei que posso pedir a correção ou a exclusão a qualquer momento.</label></div>'
+}];
+
+/* ---------------- motor ---------------- */
+var cur = 0, F = document.getElementById('f'), BAR = document.getElementById('bar'), STP = document.getElementById('steps');
+function val(n){ var e=document.querySelector('[name="'+n+'"]:checked'); return e?e.value:''; }
+function vals(n){ return [].slice.call(document.querySelectorAll('[name="'+n+'"]:checked')).map(function(e){return e.value}); }
+function v(id){ var e=document.getElementById(id); return e?e.value.trim():''; }
+function has(arr,txt){ return arr.some(function(x){return x.indexOf(txt)>-1}); }
+
+function paint(first){
+  var st = STEPS[cur];
+  STP.innerHTML = STEPS.map(function(s,i){ return '<span class="'+(i===cur?'on':(i<cur?'ok':''))+'">'+(i+1)+'. '+esc(s.k)+'</span>'; }).join('');
+  F.innerHTML = '<div class="stepno">Etapa '+(cur+1)+' de '+STEPS.length+'</div><h3 class="h">'+esc(st.t)+'</h3><p class="sub">'+esc(st.s)+'</p>'+st.html+
+    '<p class="err" id="err"></p><div class="acts">'+
+    (cur>0?'<button type="button" class="btn sec" id="back">Voltar</button>':'')+
+    '<button type="button" class="btn'+(cur===STEPS.length-1?' gold':'')+'" id="next">'+(cur===STEPS.length-1?'Enviar para o '+esc(CFG.doctorShort):'Continuar')+'</button></div>';
+  BAR.style.width = Math.round((cur/STEPS.length)*100)+'%';
+  restore();
+  var n=document.getElementById('lgpdN'); if(n) n.textContent=CFG.doctorName;
+  var b=document.getElementById('back'); if(b) b.onclick=function(){ save(); cur--; paint(); };
+  document.getElementById('next').onclick=avanca;
+  conds();
+  if(!first) document.getElementById('formulario').scrollIntoView({behavior:'smooth',block:'start'});
+}
+F.addEventListener('change', conds);
+function conds(){
+  var fr = vals('frente');
+  tog('cCalv', has(fr,'Calvície') || has(fr,'transplante capilar') || has(fr,'Queda'));
+  tog('cTx',   has(fr,'Transplante') || has(fr,'transplante') || has(fr,'operei'));
+  tog('cTxAntes', val('tx_antes') && val('tx_antes')!=='Nunca fiz');
+  tog('cQueda', has(fr,'Queda') || has(fr,'Calvície') || has(fr,'placas'));
+  tog('cCouro', has(fr,'Couro'));
+  tog('cUsou', vals('usou').filter(function(x){return x!=='Nada ainda'}).length>0);
+  tog('cOrigem', /Indicação/.test(val('origem')));
+  tog('cGesta', D.sexo==='Feminino' || val('sexo')==='Feminino');
+}
+function tog(id,on){ var e=document.getElementById(id); if(e) e.classList.toggle('on',!!on); }
+
+var CAMPOS = ['nome','nasc','tel','email','cidade','prof','origemq','queixa','tx_onde','usou_res','doze','remedios','alergias','cirurgias','exames','obs'];
+var RADIOS = ['sexo','origem','tempo','ritmo','grau','tx_quando','tx_antes','incomoda','pronto','conducao','invest','decide','data','fuma','gesta'];
+var MULTIS = ['frente','fam','tx_area','gat','couro','usou','pesa','cond'];
+function save(){
+  CAMPOS.forEach(function(id){ var e=document.getElementById(id); if(e) D[id]=e.value.trim(); });
+  RADIOS.forEach(function(n){ var e=document.querySelector('[name="'+n+'"]:checked'); if(e) D[n]=e.value; });
+  MULTIS.forEach(function(n){ if(document.querySelector('[name="'+n+'"]')) D[n]=vals(n); });
+  for(var i=0;i<IMP.length;i++){ var e=document.querySelector('[name="imp'+i+'"]:checked'); if(e) D['imp'+i]=e.value; }
+  var l=document.getElementById('lgpd'); if(l) D.lgpd=l.checked;
+}
+function restore(){
+  CAMPOS.forEach(function(id){ var e=document.getElementById(id); if(e&&D[id]) e.value=D[id]; });
+  RADIOS.forEach(function(n){ if(D[n]){ [].slice.call(document.querySelectorAll('[name="'+n+'"]')).forEach(function(e){ if(e.value===D[n]) e.checked=true; }); } });
+  MULTIS.forEach(function(n){ (D[n]||[]).forEach(function(x){ [].slice.call(document.querySelectorAll('[name="'+n+'"]')).forEach(function(e){ if(e.value===x) e.checked=true; }); }); });
+  for(var i=0;i<IMP.length;i++){ if(D['imp'+i]){ var e=document.querySelector('[name="imp'+i+'"][value="'+D['imp'+i]+'"]'); if(e) e.checked=true; } }
+  var l=document.getElementById('lgpd'); if(l&&D.lgpd) l.checked=true;
+}
+function erro(msg,id){
+  var e=document.getElementById('err'); e.textContent=msg; e.classList.add('on');
+  if(id){ var c=document.getElementById(id); if(c){ c.classList.add('bad'); c.focus(); c.scrollIntoView({block:'center',behavior:'smooth'}); } }
+  else { e.scrollIntoView({block:'center',behavior:'smooth'}); }
+}
+function avanca(){
+  var e=document.getElementById('err'); e.classList.remove('on');
+  [].slice.call(F.querySelectorAll('.bad')).forEach(function(x){x.classList.remove('bad')});
+  if(cur===0){
+    if(v('nome').split(/\s+/).length<2) return erro('Escreva o seu nome completo.','nome');
+    if(!v('nasc')) return erro('Informe a sua data de nascimento.','nasc');
+    if(!val('sexo')) return erro('Marque o sexo.');
+    if(v('tel').replace(/\D/g,'').length<10) return erro('Confira o seu WhatsApp com o DDD.','tel');
+    if(!v('cidade')) return erro('Informe a sua cidade.','cidade');
+    if(!val('origem')) return erro('Escolha como você chegou até mim.');
+  }
+  if(cur===1){
+    if(!vals('frente').length) return erro('Marque pelo menos uma opção do que você busca.');
+    if(v('queixa').length<10) return erro('Escreva um pouco mais sobre o que te incomoda.','queixa');
+    if(!val('tempo')) return erro('Escolha há quanto tempo você percebe isso.');
+  }
+  if(cur===2){
+    if(!val('incomoda')) return erro('Escolha um número de 0 a 10.');
+    if(!val('pronto')) return erro('Escolha o quanto você se sente pronto(a) para começar.');
+  }
+  if(cur===3){ if(!val('conducao')) return erro('Escolha o que você espera da consulta.'); if(vals('pesa').length>3) return erro('Marque no máximo 3 opções no que mais pesa.'); }
+  if(cur===4){
+    if(!v('remedios')) return erro('Escreva os remédios que usa, ou "nenhum".','remedios');
+    if(!v('alergias')) return erro('Escreva as suas alergias, ou "nenhuma".','alergias');
+    if(!val('fuma')) return erro('Responda se você fuma.');
+    if((D.sexo==='Feminino') && !val('gesta')) return erro('Responda sobre gestação e amamentação.');
+    if(!document.getElementById('lgpd').checked) return erro('Para enviar, preciso da sua autorização.');
+  }
+  save();
+  if(cur===STEPS.length-1) return envia();
+  cur++; paint();
+}
+
+function idade(d){ if(!d) return ''; var n=new Date(d), h=new Date(), a=h.getFullYear()-n.getFullYear(), m=h.getMonth()-n.getMonth(); if(m<0||(m===0&&h.getDate()<n.getDate())) a--; return a>0&&a<120?a:''; }
+function impTotal(){ var s=0,n=0; for(var i=0;i<IMP.length;i++){ if(D['imp'+i]!=null){ s+=+D['imp'+i]; n++; } } return n?s+'/'+(IMP.length*4):''; }
+function utm(){ var p=new URLSearchParams(location.search), o={}; ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'].forEach(function(k){ if(p.get(k)) o[k]=p.get(k); }); return o; }
+
+function envia(){
+  var btn=document.getElementById('next'); btn.disabled=true; btn.textContent='Enviando…';
+  var pay = Object.assign({}, D, {
+    idade: idade(D.nasc), impacto: impTotal(), impItens: IMP, utm: utm(),
+    enviadoEm: new Date().toISOString(),
+    medico: CFG.doctorName, clinica: CFG.clinic, writeKey: CFG.writeKey
+  });
+  function fim(){
+    STP.innerHTML='';
+    F.innerHTML = '<div class="done"><div class="tick">✓</div><h3>Recebido, '+esc((D.nome||'').split(' ')[0])+'</h3>'+
+      '<p>A sua história já está comigo. Quando você chegar, eu já vou saber o que te trouxe e onde você quer chegar.</p>'+
+      '<ol><li>A minha equipe confirma a sua consulta pelo WhatsApp.</li>'+
+      '<li>Separe exames recentes, fotos antigas do cabelo e a lista dos seus remédios.</li>'+
+      '<li>No dia, venha com o cabelo limpo, sem produtos e sem raspar. Chegue 10 minutos antes.</li>'+
+      '<li>Ao final da consulta você recebe as suas opções de plano, explicadas com calma.</li></ol>'+
+      (CFG.supportWhatsapp?'<a class="wa" href="https://wa.me/'+esc(CFG.supportWhatsapp)+'" target="_blank" rel="noopener">Falar com a equipe</a>':'')+
+      '</div>';
+    BAR.style.width='100%'; document.getElementById('formulario').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  if(!CFG.endpointUrl){ console.log('[MODO DE TESTE] ficha:', pay); setTimeout(fim,600); return; }
+  fetch(CFG.endpointUrl,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(pay)})
+    .then(fim).catch(function(){
+      btn.disabled=false; btn.textContent='Enviar para o '+CFG.doctorShort;
+      erro('Não consegui enviar agora. Confira a sua internet e tente de novo.');
+    });
+}
+paint(true);
+</script>
+</body>
+</html>
